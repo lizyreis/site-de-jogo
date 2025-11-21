@@ -1,0 +1,119 @@
+<!DOCTYPE html>
+<html lang="pt-BR">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Site de Jogos de Aposta</title>
+    <link rel="stylesheet" href="styles.css">
+</head>
+<body>
+    <header>
+        <h1>Bem-vindo ao Site de Jogos de Aposta</h1>
+        <nav>
+            <a href="index.html">Home</a>
+            <a href="jogo.html">Jogar</a>
+            <a href="perfil.html">Perfil</a>
+            <a href="regras.html">Regras</a>
+        </nav>
+    </header>
+    <main>
+        <p>Escolha um jogo e aposte pontos virtuais!</p>
+        <button onclick="window.location.href='jogo.html'">Começar a Jogar</button>
+    </main>
+    <script src="script.js"></script>
+</body>
+</html>
+<!DOCTYPE html>
+<html lang="pt-BR">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Jogar - Site de Jogos de Aposta</title>
+    <link rel="stylesheet" href="styles.css">
+</head>
+<body>
+    <header>
+        <h1>Jogos Disponíveis</h1>
+        <nav>
+            <a href="index.html">Home</a>
+            <a href="jogo.html">Jogar</a>
+            <a href="perfil.html">Perfil</a>
+            <a href="regras.html">Regras</a>
+        </nav>
+    </header>
+    <main>
+        <p>Saldo: <span id="saldo">100</span> pontos</p>
+        <div id="jogo-cara-coroa">
+            <h2>Cara ou Coroa</h2>
+            <button onclick="apostar('cara', 'cara-coroa')">Cara</button>
+            <button onclick="apostar('coroa', 'cara-coroa')">Coroa</button>
+            <p id="resultado-cara-coroa"></p>
+        </div>
+        <div id="jogo-dados">
+            <h2>Jogo de Dados (Apostar em Par ou Ímpar)</h2>
+            <button onclick="apostar('par', 'dados')">Par</button>
+            <button onclick="apostar('impar', 'dados')">Ímpar</button>
+            <p id="resultado-dados"></p>
+        </div>
+        <button onclick="reiniciarSaldo()">Reiniciar Saldo</button>
+    </main>
+    <script src="script.js"></script>
+</body>
+</html>
+<!DOCTYPE html>
+<html lang="pt-BR">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Perfil - Site de Jogos de Aposta</title>
+    <link rel="stylesheet" href="styles.css">
+</head>
+<body>
+    <header>
+        <h1>Seu Perfil</h1>
+        <nav>
+            <a href="index.html">Home</a>
+            <a href="jogo.html">Jogar</a>
+            <a href="perfil.html">Perfil</a>
+            <a href="regras.html">Regras</a>
+        </nav>
+    </header>
+    <main>
+        <p>Nome: <span id="nome">Usuário Anônimo</span></p>
+        <p>Saldo: <span id="saldo-perfil">100</span> pontos</p>
+        <h3>Histórico de Apostas</h3>
+        <ul id="historico"></ul>
+        <button onclick="login()">Login (Simulado)</button>
+        <button onclick="logout()">Logout</button>
+    </main>
+    <script src="script.js"></script>
+</body>
+</html>
+<!DOCTYPE html>
+<html lang="pt-BR">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Regras - Site de Jogos de Aposta</title>
+    <link rel="stylesheet" href="styles.css">
+</head>
+<body>
+    <header>
+        <h1>Regras dos Jogos</h1>
+        <nav>
+            <a href="index.html">Home</a>
+            <a href="jogo.html">Jogar</a>
+            <a href="perfil.html">Perfil</a>
+            <a href="regras.html">Regras</a>
+        </nav>
+    </header>
+    <main>
+        <h2>Cara ou Coroa</h2>
+        <p>Aposte 10 pontos. Se acertar, ganha 20; se errar, perde 10.</p>
+        <h2>Dados</h2>
+        <p>Aposte 10 pontos em par ou ímpar. Soma dos dados decide.</p>
+        <p>Saldo inicial: 100 pontos. Tudo é virtual!</p>
+    </main>
+    <script src="script.js"></script>
+</body>
+</html>
